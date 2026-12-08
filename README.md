@@ -43,7 +43,6 @@ Also as a website, with a "Report broken link" button on every entry: [leon-wbr.
 - [GC Forms](https://github.com/cds-snc/platform-forms-client) - Source of GC Forms, the federal government's accessible bilingual form builder.
 - [GC Notify](https://notification.canada.ca/) - Free email and text-message notification service for Canadian public servants.
 - [GC Notify API](https://github.com/cds-snc/notification-api) - Source of the GC Notify API, a fork of GOV.UK Notify adapted for Canada.
-- [Government of Canada Open Source](https://github.com/swill/awesome-gc#readme) - Open source policies, frameworks, libraries and software from the Government of Canada.
 - [Ontario on GitHub (ongov)](https://github.com/ongov) - Open source code from the Government of Ontario, including the Ontario Design System.
 - [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada) - The licence behind most federal open data, and what it lets you do.
 - [Open Resource Exchange](https://code.open.canada.ca/en/index.html) - Federal catalogue of open source software and open standards used across government.
@@ -154,7 +153,6 @@ Also as a website, with a "Report broken link" button on every entry: [leon-wbr.
 - [Federal Corporation API](https://ised-isde.canada.ca/site/corporations-canada/en/data-services) - Look up federally incorporated companies by name or number.
 - [finiki](https://finiki.org/) - Canadian financial wiki on investing, tax and retirement.
 - [finiki Resources and Links](https://finiki.org/wiki/Resources_and_links) - Bond, exchange-rate, historical-data and investor-education links for Canadian investors.
-- [Personal Finance Canada](https://github.com/NickLewanowicz/awesome-personal-finance-canada#readme) - Online resources for managing your money in Canada.
 - [r/PersonalFinanceCanada Wiki](https://www.reddit.com/r/PersonalFinanceCanada/wiki/index/) - Community guides, reading list and tools for Canadian personal finance.
 - [tax-ca](https://github.com/kronostechnologies/tax-ca) - TypeScript package with Canadian tax rates and calculation functions by province.
 - [TaxTips.ca](https://www.taxtips.ca/) - Independent Canadian tax rates, calculators and explanations, by province.
@@ -198,7 +196,6 @@ Also as a website, with a "Report broken link" button on every entry: [leon-wbr.
 
 ## Jobs and Careers
 
-- [Canada Tech Employers](https://github.com/TrilemmaFoundation/canada-tech#readme) - Tech employers headquartered in Canada.
 - [Canadian Internship List](https://github.com/Bobwillrule/Canadian-Internship-List#readme) - Canadian tech internships and co-ops for 2027.
 - [Canadian Tech Internships](https://github.com/negarprh/Canadian-Tech-Internships-2027#readme) - Crowdsourced tech internships and co-ops across Canada, renewed each season.
 - [GC Digital Talent](https://talent.canada.ca/en) - Federal recruiting platform for digital and tech roles.

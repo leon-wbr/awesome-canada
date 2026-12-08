@@ -7,6 +7,7 @@ Entries from [Awesome Canada](README.md) that are still useful but no longer kep
 - [Canada GTFS geodata](https://github.com/federal-geospatial-platform/canada-gtfs) - Generates geodata for Canadian transit agencies' stops and routes from GTFS feeds. Last commit 2022.
 - [canada_sin](https://github.com/syvb/canada_sin) - Rust crate for validating and parsing Canadian social insurance numbers. Last commit 2020.
 - [Montréal Open Source](https://github.com/opensourcecities/montreal#readme) - Open source companies, people and projects from Montréal. Last commit 2023.
+- [Personal Finance Canada](https://github.com/NickLewanowicz/awesome-personal-finance-canada#readme) - Online resources for managing your money in Canada. Last commit 2023.
 - [Toronto](https://github.com/rodolfobandeira/awesome-toronto#readme) - Tips for getting around and living in Toronto. Last commit 2022.
 - [Toronto Open Source](https://github.com/opensourcecities/toronto#readme) - Open source companies, people and projects from Toronto. Last commit 2024.
 - [Vancouver Open Source](https://github.com/opensourcecities/vancouver#readme) - Open source companies, people and projects from Vancouver. Last commit 2020.
