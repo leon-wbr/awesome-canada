@@ -17,4 +17,8 @@ exclude = [
   "^https://www\\.btb\\.termiumplus\\.gc\\.ca/",
   "^https://www\\.thecanadianencyclopedia\\.ca/",
   "^https://www\\.canadapost-postescanada\\.ca/",
+  "^https://finiki\\.org/",
+  "^https://vectorinstitute\\.ai/",
+  "^https://www\\.jobbank\\.gc\\.ca/",
+  "^https://www\\.reddit\\.com/",
 ]
