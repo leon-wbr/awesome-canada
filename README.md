@@ -183,7 +183,6 @@ Also as a website, with a "Report broken link" button on every entry: [leon-wbr.
 - [Civic Tech Toronto](https://civictech.ca/) - Weekly civic tech hacknights in Toronto.
 - [Code for Canada](https://codefor.ca/) - Nonprofit that placed technologists in government and ran civic tech events.
 - [ConFoo](https://confoo.ca/) - Multi-technology developer conference in Montréal.
-- [CS Resource Hub](https://github.com/NicholasXydis/CSResourceHub#readme) - Hackathons, programs, scholarships and learning resources for Canadian computer science students.
 - [FWD50](https://fwd50.com/) - Ottawa conference on digital government.
 - [Maritimes Tech](https://github.com/adamduval/awesome-maritimes-tech#readme) - The tech scene of New Brunswick, Nova Scotia and Prince Edward Island.
 - [Montréal Python](https://montrealpython.org/) - Python user group in Montréal.
