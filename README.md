@@ -206,6 +206,7 @@ Also as a website, with a "Report broken link" button on every entry: [leon-wbr.
 
 ## Immigration and Residency
 
+- [Canada One Newcomer Guides](https://github.com/canaone-ca/canada-one) - Plain-language guides in English and Russian on housing, jobs, health care and transit for the first weeks after arrival, with an offline PDF.
 - [CLB and NCLC Equivalency Charts](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html) - Official tables converting IELTS, CELPIP, PTE Core, TEF Canada and TCF Canada scores to Canadian Language Benchmarks.
 - [CRS Calculator](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score.html) - IRCC's tool for estimating a Comprehensive Ranking System score in Express Entry.
 - [Discover Canada](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html) - The official study guide for the citizenship test.
