@@ -153,6 +153,7 @@ Also as a website, with a "Report broken link" button on every entry: [leon-wbr.
 - [Federal Corporation API](https://ised-isde.canada.ca/site/corporations-canada/en/data-services) - Look up federally incorporated companies by name or number.
 - [finiki](https://finiki.org/) - Canadian financial wiki on investing, tax and retirement.
 - [finiki Resources and Links](https://finiki.org/wiki/Resources_and_links) - Bond, exchange-rate, historical-data and investor-education links for Canadian investors.
+- [PockBox Canada cash advance fees](https://pockbox.com/best-canadian-cash-advance-apps/) - Comparison of Canadian cash advance and earned-wage app limits and fees, with a public JSON table.
 - [r/PersonalFinanceCanada Wiki](https://www.reddit.com/r/PersonalFinanceCanada/wiki/index/) - Community guides, reading list and tools for Canadian personal finance.
 - [tax-ca](https://github.com/kronostechnologies/tax-ca) - TypeScript package with Canadian tax rates and calculation functions by province.
 - [TaxTips.ca](https://www.taxtips.ca/) - Independent Canadian tax rates, calculators and explanations, by province.
